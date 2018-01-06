@@ -1,0 +1,1 @@
+[Info Admin Manual](https://github.com/STIW2024/Organic-Farm/blob/Development/Info%20Admin%20Manual%20For%20Organic%20Agriculture%20Website.pdf)
