@@ -1,1 +1,1 @@
-![Use Case Diagram](https://github.com/STIW2024/Organic-Farm/blob/238605/UseCaseDiagram.jpg)
+![Use Case Diagram](https://github.com/STIW2024/Organic-Farm/blob/238605/UseCase.jpg)
